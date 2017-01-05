@@ -1,1 +1,1 @@
-### for information about the Ecore metamodel extraction see the [wiki](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki) of the project [EcoreMetamodeExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction).
+### For information about the Ecore metamodel extraction see the [wiki](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki) of the project [EcoreMetamodeExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction).
